@@ -47,9 +47,9 @@ end
 -- ============================================================================
 _G.g_masterahsanyt_MagicConfig = _G.g_masterahsanyt_MagicConfig or {
     Enabled        = true,
-    Head           = 3.0,
-    Body           = 1.5,
-    Legs           = 1.0,
+    Head           = 1.9,
+    Body           = 1.4,
+    Legs           = 1.2,
     LongRangeBoost = true,
     ProneBoost     = true,
 }
